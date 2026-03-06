@@ -55,17 +55,4 @@ Welcome to the Cinderbox wiki!
     └── (your mods here)
 ```
 
-## How to install mods
-
-Extract the mod file into the `StardewValley/Mods` folder.
-
-## How to view the parsed SMAPI log
-
-1. Go to https://smapi.io/log
-
-2. Find the `StardewValley/ErrorLogs` folder and upload the file named `SMAPI-crash.txt` or `SMAPI-latest.txt`.
-
-***
-
-
 You can also [join the community](https://www.discord.gg/cinderbox) for help from Android players and developers!
