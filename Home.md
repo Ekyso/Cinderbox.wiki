@@ -6,7 +6,7 @@ Welcome to the Cinderbox wiki!
    
 2. Create a folder named `StardewValley` in the root of your user storage. Your device does **not** need to be rooted. The root is just the main storage before you enter any folders.
 
-   If you don't know where the root of your user storage is, you can launch the apk once and it should create the folders for you. After launching the game for the first time, the `cinderbox-internal` folder is created along with a config.ini file. In there, you can set `portrait` to `true` if you want to try playing in portrait orientation.
+   If you don't know where the root of your user storage is, you can launch the apk once and it should create the folders for you. **If you do it this way, you need to clear the app data/cache after the files are in the correct directory and then relaunch the game.**
 
 3. Extract `smapi-internal.zip` into its own folder:
    ```
@@ -26,6 +26,8 @@ Welcome to the Cinderbox wiki!
    ```
    StardewValley/GameFiles
    ```
+  After launching the game for the first time, the `cinderbox-internal` folder is created along with a `config.ini` file. In the `config.ini` file you'll find optional keys you can modify. Just a heads up, the performance patches are experimental. I haven't ran into any problems with mods, but if you run into any issues make sure these are set to false first.
+
 
 ### Final Folder Structure
 
