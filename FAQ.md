@@ -1,5 +1,3 @@
-## FAQ
-
 ### Where can I find the Stardew Valley PC game files?
 
 Purchase from [Steam](https://store.steampowered.com/app/413150/Stardew_Valley/), [GOG](https://www.gog.com/en/game/stardew_valley), or [HumbleBundle](https://www.humblebundle.com/store/stardew-valley). 
