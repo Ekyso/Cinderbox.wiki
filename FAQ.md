@@ -8,7 +8,7 @@ Those can be found [here](https://github.com/Ekyso/SMAPI).
 
 ### What's version of SMAPI does Cinderbox run? 
 
-Currently, we are on a custom fork for the latest 4.5.1 build. 
+Currently, we are on a custom fork of the latest 4.5.1 build. 
 
 ### Can I use the official desktop version of SMAPI?
 
