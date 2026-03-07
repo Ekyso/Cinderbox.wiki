@@ -1,6 +1,6 @@
 ### Where can I find the Cinderbox apk?
 
-Currently, the **ONLY** place download the file is from Nexus. This will change once the source code is uploaded.
+Currently, the **ONLY** place download the file is from [this repo](https://github.com/Ekyso/Cinderbox/releases/), Nexus, or the official [Cinderbox Discord server](https://discord.gg/cinderbox). This will change once the source code is uploaded.
 
 ### Where can I find the Stardew Valley PC game files?
 
