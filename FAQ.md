@@ -36,9 +36,13 @@ The fastest way to get support is to join our [Discord server](https://discord.g
 There are multiple components that are in the process of being decoupled so I can separate them into their own repos. These include forks of the MonoGame Framework, SMAPI, Harmony, Mono runtime and the Cinderbox Launcher itself. Once these are separated and have proper documentation, they will be uploaded to their respective repos here on Github under the MIT license.
 
 ### What inputs does it support?
-- we built a custom Virtual Joypad similar to the Virtual Joypad found on the mobile version of Stardew Valley. 
+- Touch controls including a custom Virtual Joypad similar to the Virtual Joypad found on the mobile version of Stardew Valley. 
 - Physical gamepads work like the desktop version of Stardew Valley.
 - Physical mouse and keyboard work like the desktop version of Stardew Valley. If you use a physical keyboard and mouse, disconnecting/connecting mid game will cause the app to crash. This will be fixed in a later version.
+
+### Is TapToMove available?
+
+No. We need permission from ConcernedApe and team to port over the code from Mobile Stardew Valley. We may look into implementing our own custom TapToMove some time in the future.
 
 ### How do I open the game menu with just touch controls?
 
