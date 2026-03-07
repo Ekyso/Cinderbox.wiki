@@ -1,3 +1,7 @@
+### Where can I find the Cinderbox apk?
+
+Currently, the **ONLY** place download the file is from Nexus. This will change once the source code is uploaded.
+
 ### Where can I find the Stardew Valley PC game files?
 
 Purchase from [Steam](https://store.steampowered.com/app/413150/Stardew_Valley/), [GOG](https://www.gog.com/en/game/stardew_valley), or [HumbleBundle](https://www.humblebundle.com/store/stardew-valley). 
@@ -25,4 +29,12 @@ Extract the mod file into the `StardewValley/Mods` folder. Just like you would o
 
 ### Where can I find support for Cinderbox?
 
-The fastest way to get support is to join our [Discord server](https://discord.gg/Cinderbox)
+The fastest way to get support is to join our [Discord server](https://discord.gg/Cinderbox) and ask in our support channels. As a courtesy to the Official Stardew Valley Discord server, please do not hound them for questions they cannot answer.
+
+### Where's the source code?
+
+There are multiple components that are in the process of being decoupled so I can separate them into their own repos. These include forks of the MonoGame Framework, SMAPI, Harmony, Mono runtime and the Cinderbox Launcher itself. Once these are separated and have proper documentation, they will be uploaded to their respective repos here on Github under the MIT license.
+
+### Can I donate?
+
+We do not accept donations of any kind. We built this launcher because we love Stardew Valley as much as you do. Instead, send your support to ConcernApe and his team by purchasing Stardew Valley from official channels or Stardew Valley merchandise from the official store: [https://www.stardewvalley.net/shop/](https://www.stardewvalley.net/shop/)
