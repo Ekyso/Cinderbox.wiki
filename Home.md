@@ -54,5 +54,3 @@ Welcome to the Cinderbox wiki!
 └── Mods/
     └── (your mods here)
 ```
-
-You can also [join the community](https://www.discord.gg/cinderbox) for help from Android players and developers!
