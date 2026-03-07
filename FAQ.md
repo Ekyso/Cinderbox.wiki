@@ -27,7 +27,7 @@ Extract the mod file into the `StardewValley/Mods` folder. Just like you would o
 1. Go to https://smapi.io/log
 2. Find the `StardewValley/ErrorLogs` folder and upload the file named `SMAPI-crash.txt` or `SMAPI-latest.txt`.
 
-### What inputs does it support?
+### What inputs does Cinderbox support?
 - Touch controls including a custom Virtual Joypad similar to the Virtual Joypad found on the mobile version of Stardew Valley. 
 - Physical gamepads work like the desktop version of Stardew Valley.
 - Physical mouse and keyboard work like the desktop version of Stardew Valley. If you use a physical keyboard and mouse, disconnecting/connecting mid game will cause the app to crash. This will be fixed in a later version.
