@@ -12,7 +12,7 @@ Currently, we are on a custom fork of the latest 4.5.1 build by Pathoschild.
 
 ### Can I use the official desktop version of SMAPI?
 
-The PC SMAPI will **NOT** work for Cinderbox. You MUST download our forked version. Likewise, the SMAPI for Cinderbox will **NOT** work for Desktop Stardew Valley.
+The PC SMAPI will **NOT** work for Cinderbox. You MUST download our forked version. Likewise, the SMAPI for Cinderbox will **NOT** work on a desktop for Stardew Valley.
 
 ### How do I install a mod?
 
