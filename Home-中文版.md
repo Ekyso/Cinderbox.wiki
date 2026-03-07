@@ -1,6 +1,6 @@
 欢迎来到Cinderbox的wiki！
 
-## Installation Guide 安装指南中文版
+## 安装指南
 1.安装apk文件，即安装包
 
 2.在你的用户存储根目录下创建一个文件夹，名为StardewValley。注意，你的设备不需要进行root操作，这里指的根目录是你在进入任何文件夹之前的主储存。
