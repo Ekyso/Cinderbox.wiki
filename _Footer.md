@@ -1,1 +1,1 @@
-[Join the community](https://www.discord.gg/cinderbox) for help from Android players and developers!
+Join the Cinderbox community on [Discord](https://www.discord.gg/cinderbox) for additional support from Android players and developers!
