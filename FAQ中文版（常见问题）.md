@@ -8,7 +8,7 @@
 
 ### 在哪里可以找到Cinderbox能够使用的SMAPI？
 
-最新版本的供Cinderbox使用的SMAPI可以在[这里]找到并下载(https://github.com/Ekyso/SMAPI-for-Cinderbox/releases/)。
+最新版本的供Cinderbox使用的SMAPI可以在这里找到并下载(https://github.com/Ekyso/SMAPI-for-Cinderbox/releases/)。
 
 ### 能够在Cinderbox上运行的SMAPI版本是哪个？
 
