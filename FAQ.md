@@ -27,14 +27,6 @@ Extract the mod file into the `StardewValley/Mods` folder. Just like you would o
 1. Go to https://smapi.io/log
 2. Find the `StardewValley/ErrorLogs` folder and upload the file named `SMAPI-crash.txt` or `SMAPI-latest.txt`.
 
-### Where can I find support for Cinderbox?
-
-The fastest way to get support is to join our [Discord server](https://discord.gg/Cinderbox) and ask in our support channels. As a courtesy to the Official Stardew Valley Discord server, please do not hound them for questions they cannot answer.
-
-### Where's the source code?
-
-There are multiple components that are in the process of being decoupled so I can separate them into their own repos. These include forks of the MonoGame Framework, SMAPI, Harmony, Mono runtime and the Cinderbox Launcher itself. Once these are separated and have proper documentation, they will be uploaded to their respective repos here on Github under the MIT license.
-
 ### What inputs does it support?
 - Touch controls including a custom Virtual Joypad similar to the Virtual Joypad found on the mobile version of Stardew Valley. 
 - Physical gamepads work like the desktop version of Stardew Valley.
@@ -47,6 +39,14 @@ No. We need permission from ConcernedApe and team to port over the code from Mob
 ### How do I open the game menu with just touch controls?
 
 - Tap on the DayTimeMoneyBox in the top right.
+
+### Where can I find support for Cinderbox?
+
+The fastest way to get support is to join our [Discord server](https://discord.gg/Cinderbox) and ask in our support channels. As a courtesy to the Official Stardew Valley Discord server, please do not hound them for questions they cannot answer.
+
+### Where's the source code?
+
+There are multiple components that are in the process of being decoupled so I can separate them into their own repos. These include forks of the MonoGame Framework, SMAPI, Harmony, Mono runtime and the Cinderbox Launcher itself. Once these are separated and have proper documentation, they will be uploaded to their respective repos here on Github under the MIT license.
 
 ### Can I donate?
 
