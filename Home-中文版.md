@@ -2,7 +2,9 @@
 
 ## Installation Guide 安装指南中文版
 1.安装apk文件，即安装包
+
 2.在你的用户存储根目录下创建一个文件夹，名为StardewValley。注意，你的设备不需要进行root操作，这里指的根目录是你在进入任何文件夹之前的主储存。
+
 3.解压`smapi-internal.zip`并放进对应的文件夹
    ```
    StardewValley/smapi-internal
@@ -23,7 +25,7 @@
 
 在你第一次启动游戏之后，名为 `cinderbox-internal` 的文件夹以及里面的`config.ini` 文件会一起自动出现。在`config.ini`文件里你可以设置调整可选的按键。不过，性能补丁(performance patches)仍在实验阶段。目前使用模组没有遇到任何问题，但是如果你遇到了问题，请将他们设置为“否”(false)。
 
-### 最后的文件结构如下
+### 最后的文件结构
 
 ```
 /storage/emulated/0/StardewValley/
