@@ -35,6 +35,15 @@ The fastest way to get support is to join our [Discord server](https://discord.g
 
 There are multiple components that are in the process of being decoupled so I can separate them into their own repos. These include forks of the MonoGame Framework, SMAPI, Harmony, Mono runtime and the Cinderbox Launcher itself. Once these are separated and have proper documentation, they will be uploaded to their respective repos here on Github under the MIT license.
 
+### What inputs does it support?
+- we built a custom Virtual Joypad similar to the Virtual Joypad found on the mobile version of Stardew Valley. 
+- Physical gamepads work like the desktop version of Stardew Valley.
+- Physical mouse and keyboard work like the desktop version of Stardew Valley. If you use a physical keyboard and mouse, disconnecting/connecting mid game will cause the app to crash. This will be fixed in a later version.
+
+### How do I open the game menu with just touch controls?
+
+- Tap on the DayTimeMoneyBox in the top right.
+
 ### Can I donate?
 
 We do not accept donations of any kind. We built this launcher because we love Stardew Valley as much as you do. Instead, send your support to ConcernApe and his team by purchasing Stardew Valley from official channels or Stardew Valley merchandise from the official store: [https://www.stardewvalley.net/shop/](https://www.stardewvalley.net/shop/)
