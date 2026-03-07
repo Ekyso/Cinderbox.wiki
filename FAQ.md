@@ -8,7 +8,7 @@ Purchase from [Steam](https://store.steampowered.com/app/413150/Stardew_Valley/)
 
 ### Where can I find SMAPI for Cinderbox?
 
-Those can be found [here](https://github.com/Ekyso/SMAPI).
+The latest version can be found [here](https://github.com/Ekyso/SMAPI-for-Cinderbox/releases/).
 
 ### What's version of SMAPI does Cinderbox run? 
 
