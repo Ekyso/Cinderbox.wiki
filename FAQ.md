@@ -40,13 +40,13 @@ No. We need permission from ConcernedApe and team to port over the code from Mob
 
 - Tap on the DayTimeMoneyBox in the top right.
 
-### Where can I find support for Cinderbox?
-
-The fastest way to get support is to join our [Discord server](https://discord.gg/Cinderbox) and ask in our support channels. As a courtesy to the Official Stardew Valley Discord server, please do not hound them for questions they cannot answer.
-
 ### Where's the source code?
 
 There are multiple components that are in the process of being decoupled so I can separate them into their own repos. These include forks of the MonoGame Framework, SMAPI, Harmony, Mono runtime and the Cinderbox Launcher itself. Once these are separated and have proper documentation, they will be uploaded to their respective repos here on Github under the MIT license.
+
+### Where can I find support for Cinderbox?
+
+The fastest way to get support is to join our [Discord server](https://discord.gg/Cinderbox) and ask in our support channels. As a courtesy to the Official Stardew Valley Discord server, please do not hound them for questions they cannot answer.
 
 ### Can I donate?
 
