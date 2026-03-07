@@ -1,0 +1,1 @@
+[Join the community](https://www.discord.gg/cinderbox) for help from Android players and developers!
