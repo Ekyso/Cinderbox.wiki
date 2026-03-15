@@ -12,7 +12,7 @@
 
 ### 能够在Cinderbox上运行的SMAPI版本是哪个？
 
-目前，我们使用的是来自Pathoschild的最新4.5.1的定制分支。
+目前，我们使用的是来自Pathoschild的最新4.5.2的定制分支。
 
 ### 我可以使用官方PC版本的SMAPI吗？
 
