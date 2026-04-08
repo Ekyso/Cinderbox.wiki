@@ -1,6 +1,6 @@
 ### 我在哪里可以下载Cinderbox的安装包？
 
-目前，**唯一**可以下载Cinderbox的地方在[这个页面](https://github.com/Ekyso/Cinderbox/releases/)，[Nexus](https://www.nexusmods.com/stardewvalley/mods/43278)，或者是[Cinderbox的公开官方服务器](https://discord.gg/cinderbox)。一旦源代码上传，这种情况将会有所改变。
+目前，**唯一**可以下载Cinderbox的地方在[这个页面](https://github.com/Ekyso/Cinderbox/releases/)，[Nexus](https://www.nexusmods.com/stardewvalley/mods/43278)，或者是[Cinderbox的公开官方服务器](https://discord.gg/cinderbox-1464708507923124264)。一旦源代码上传，这种情况将会有所改变。
 
 ### 我在哪里可以找到PC版本的游戏文件？
 
