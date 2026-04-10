@@ -14,6 +14,10 @@ The latest version can be found [here](https://github.com/Ekyso/SMAPI-for-Cinder
 
 Currently, we are on a custom fork of the latest 4.5.2 build by Pathoschild.
 
+### What are the device requirements for Cinderbox?
+
+The device must be 64-bit, running Android 12 or higher.
+
 ### Can I use the official desktop version of SMAPI?
 
 The PC SMAPI will **NOT** work for Cinderbox. You MUST download our forked version. Likewise, the SMAPI for Cinderbox will **NOT** work on a desktop for Stardew Valley.
