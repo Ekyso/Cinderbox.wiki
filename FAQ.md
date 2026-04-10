@@ -10,7 +10,7 @@ Purchase from [Steam](https://store.steampowered.com/app/413150/Stardew_Valley/)
 
 The latest version can be found [here](https://github.com/Ekyso/SMAPI-for-Cinderbox/releases/).
 
-### What's version of SMAPI does Cinderbox run? 
+### What version of SMAPI does Cinderbox run? 
 
 Currently, we are on a custom fork of the latest 4.5.2 build by Pathoschild.
 
