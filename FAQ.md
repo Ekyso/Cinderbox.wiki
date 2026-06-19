@@ -64,11 +64,11 @@ The log can also be manually uploaded:
 2. Find the `StardewValley/ErrorLogs` folder and upload the file named `SMAPI-crash.txt` or `SMAPI-latest.txt`.
 
 ### Why is my game lagging?
-On the Cinderbox home screen, tap the cog on the top right and turn on Event Profiling. You can play for a day, then close the game and tap Last Session on the home screen to upload your log. Check for mods that take longer to work or appear more often than others. Consider removing mods that cause issues.
+On the Cinderbox home screen, tap the cog on the top right and turn on `Event Profiling`. You can play for a day, then close the game and tap Last Session on the home screen to upload your log. Check for mods that take longer to work or appear more often than others. Consider removing mods that cause issues.
 
 Make sure to turn Event Profiling off when you're not using it as it is an extra thing for your device to process.
 
-In the StardewValley > cinderbox-internal folder, there is a file named config.ini with some options that may help with optimization. Event Profiling can also be turned on here if you are on a version where it is not included in the app settings.
+In the `StardewValley/cinderbox-internal` folder, there is a file named `config.ini` with some options that may help with optimization. Event Profiling can also be turned on here if you are on a version where it is not included in the app settings.
 
 ### Why does my game have no background sound?
 Make sure your Stardew Valley game is updated to the latest version, copy the entire Content folder and replace your Content files with it. Make sure all the files are the same as what you have on PC.
