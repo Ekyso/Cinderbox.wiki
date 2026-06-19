@@ -2,6 +2,14 @@ Welcome to the Cinderbox wiki!
 
 ## Installation Guide
 
+As of version 0.3.2 and later, it is no longer necessary to manually pick out the required files. Just compress the Stardew Valley folder into a zip file, then install it using the app. The required files will be detected by Cinderbox.
+
+Make sure the SMAPI version is the corresponding one for your Cinderbox version.
+- If your Cinderbox is from Nexus, you can use the app to download and install it.
+- If your Cinderbox is the beta or alpha version from Discord, download and install the SMAPI zip file that comes along with it.
+
+The instructions below are for a manual installation.
+
 1. Install the APK.
    
 2. Create a folder named `StardewValley` in the root of your user storage. Your device does **not** need to be rooted. The root is just the main storage before you enter any folders.
