@@ -57,14 +57,14 @@ For other file types, extract the mod file into the `StardewValley/Mods` folder.
 
 ### My game crashed! How can I view the logs?
 
-Tap `Last Session` on the home screen and upload your log to the SMAPI website. Paste the text somewhere, like the #cinderbox-log-dump channel on Discord, and open the link.
+Tap `Last Session` on the home screen and upload your log to the SMAPI website. Paste the text somewhere, like the #[cinderbox-log-dump](https://discord.com/channels/1464708507923124264/1489476644971479040) channel on Discord, and open the link.
 
 The log can also be manually uploaded:
 1. Go to https://smapi.io/log
 2. Find the `StardewValley/ErrorLogs` folder and upload the file named `SMAPI-crash.txt` or `SMAPI-latest.txt`.
 
 ### Why is my game lagging?
-On the Cinderbox home screen, tap the cog on the top right and turn on `Event Profiling`. You can play for a day, then close the game and tap Last Session on the home screen to upload your log. Check for mods that take longer to work or appear more often than others. Consider removing mods that cause issues.
+On the Cinderbox home screen, tap the cog on the top right and turn on `Event Profiling`. You can play for a day, then close the game and tap `Last Session` on the home screen to upload your log. Check for mods that take longer to work or appear more often than others. Consider removing mods that cause issues.
 
 Make sure to turn Event Profiling off when you're not using it as it is an extra thing for your device to process.
 
@@ -96,9 +96,9 @@ Go to the in-game options and set the virtual joypad to show above menus. Move t
 Go to the in-game options and set the virtual joypad to show above menus.  Move the cursor onto the bait/ammo by tapping on it twice. Tap the right button (B) and navigate to the fishing rod or slingshot. Tap the left button (A).
 
 ### Can I use commands?
-You will need the special Cinderbox version of So Many Toolbars found on the Discord server. The Nexus version will not work. Console Commands is also downloadable on the Discord server.
+You will need the special Cinderbox version of [So Many Toolbars](https://discord.com/channels/1464708507923124264/1506740407466201189) found on the Discord server. The Nexus version will not work. [Console Commands](https://discord.com/channels/1464708507923124264/1482758017953829035) is also downloadable on the Discord server.
 
-Create a QuickAction toolbar. Then, return to the global toolbar settings and scroll down to the bottom of the options for the newly created toolbar. Select Manage saved commands. From there, add the individual commands you want to use. You can then use these as QuickAction keys, similar to other keybinds.
+Create a QuickAction toolbar. Then, return to the global toolbar settings and scroll down to the bottom of the options for the newly created toolbar. Select `Manage saved commands`. From there, add the individual commands you want to use. You can then use these as QuickAction keys, similar to other keybinds.
 
 ## Support
 
