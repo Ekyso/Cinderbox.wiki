@@ -1,6 +1,15 @@
 欢迎来到Cinderbox的wiki！
 
 ## 安装指南
+
+从v0.3.2及之后的版本起，无需手动选择所需文件。只需要把Stardew Valley文件夹压缩成zip文件，然后用app安装它。Cinderbox会自行检测所需文件。
+
+请确保SMAPI版本与你的Cinderbox版本是对应的。
+- 如果你的Cinderbox是从Nexus下载的，你可以使用app下载并安装SMAPI。
+- 如果你的Cinderbox是来自Discord服务器的beta或者alpha版本，下载并安装和Cinderbox app一起发布出来的SMAPI。
+
+下面是手动安装指南。
+
 1.安装apk文件，即安装包
 
 2.在你的用户存储根目录下创建一个文件夹，名为StardewValley。注意，你的设备不需要进行root操作，这里指的根目录是你在进入任何文件夹之前的主储存。
