@@ -22,6 +22,7 @@ If you have the game purchased on your Steam account, you can try the Cinderbox 
 
 There are multiple components that are in the process of being decoupled so I can separate them into their own repos. These include forks of the MonoGame Framework, SMAPI, Harmony, Mono runtime and the Cinderbox Launcher itself. Once these are separated and have proper documentation, they will be uploaded to their respective repos here on Github under the MIT license.
 
+
 ## Compatibility
 
 ### What are the device requirements for Cinderbox?
@@ -35,6 +36,7 @@ Currently, we are on a custom fork of the latest 4.5.2 build by Pathoschild.
 ### Can I use the official desktop version of SMAPI?
 
 The PC SMAPI will **NOT** work for Cinderbox. You MUST download our forked version. Likewise, the SMAPI for Cinderbox will **NOT** work on a desktop for Stardew Valley.
+
 
 ## Installation & Troubleshooting
 
@@ -63,6 +65,29 @@ The log can also be manually uploaded:
 1. Go to https://smapi.io/log
 2. Find the `StardewValley/ErrorLogs` folder and upload the file named `SMAPI-crash.txt` or `SMAPI-latest.txt`.
 
+### Should I worry about the warnings I am getting?
+
+Generally, warnings with orange text in the SMAPI log parser are not something to worry about. These are mostly informational and do not indicate a problem with gameplay or your save file.
+
+Here are a few common examples:
+
+- **"Couldn't check for a new version of SMAPI. This won't affect your game, but you won't be notified of new versions if this keeps happening."**
+   - This does not apply to Cinderbox as the update check is for PC SMAPI. You can use the Updates tab in the app, or join the Discord server for early beta releases.
+
+- **"Couldn't check for new mod versions. This won't affect your game, but you won't be notified of mod updates if this keeps happening."**
+   - This means that some installed mods did not include an update key, so SMAPI cannot automatically check for updates.
+
+- **"These mods change the save serializer. They may corrupt your save files, or make them unusable if you uninstall these mods."**  
+  - The listed mods change how save files are written. The changes become part of the save while the mods are installed, so removing them later can make the save have issues.
+
+   - SpaceCore in particular handles this in a safe way, so it will not cause issues if it is your only mod causing this warning.
+
+- **"Game init timeout - continuing anyway"**  
+  - The game is taking longer than expected to start up, but SMAPI keeps loading regardless. This can be caused by device storage, having many mods, or a heavy mod.
+
+- **"SMAPI fixed maps loaded by this mod to prevent errors. See the log file for details."**
+   - There are some inconsistencies with the map mods mentioned after. You may see some odd or mismatched tiles, but this will not break your save.
+
 ### Why is my game lagging?
 On the Cinderbox home screen, tap the cog on the top right and turn on `Event Profiling`. You can play for a day, then close the game and tap `Last Session` on the home screen to upload your log. Check for mods that take longer to work or appear more often than others. Consider removing mods that cause issues.
 
@@ -76,6 +101,7 @@ Make sure your Stardew Valley game is updated to the latest version, copy the en
 ### Why are my files from Vortex not working?
 
 If you download your mods through Nexus Mods's Vortex mod manager, the original mod files you need to copy are stored in Vortex’s `downloads/appdata` folder, not your Stardew folder.
+
 
 ## Controls & Navigation
 
@@ -103,6 +129,7 @@ Go to the in-game options and set the virtual joypad to show above menus.  Move 
 You will need the special Cinderbox version of [So Many Toolbars](https://discord.com/channels/1464708507923124264/1506740407466201189) found on the Discord server. The Nexus version will not work. [Console Commands](https://discord.com/channels/1464708507923124264/1482758017953829035) is also downloadable on the Discord server.
 
 Create a QuickAction toolbar. Then, return to the global toolbar settings and scroll down to the bottom of the options for the newly created toolbar. Select `Manage saved commands`. From there, add the individual commands you want to use. You can then use these as QuickAction keys, similar to other keybinds.
+
 
 ## Support
 
