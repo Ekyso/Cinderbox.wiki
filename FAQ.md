@@ -73,6 +73,10 @@ In the `StardewValley/cinderbox-internal` folder, there is a file named `config.
 ### Why does my game have no background sound?
 Make sure your Stardew Valley game is updated to the latest version, copy the entire Content folder and replace your Content files with it. Make sure all the files are the same as what you have on PC.
 
+### Why are my files from Vortex not working?
+
+If you download your mods through Nexus Mods' Vortex mod manager, the original mod files you need to copy are stored in Vortex’s `downloads/appdata` folder, not your Stardew folder.
+
 ## Controls & Navigation
 
 ### What inputs does Cinderbox support?
