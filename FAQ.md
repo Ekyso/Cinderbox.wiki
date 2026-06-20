@@ -75,7 +75,7 @@ Make sure your Stardew Valley game is updated to the latest version, copy the en
 
 ### Why are my files from Vortex not working?
 
-If you download your mods through Nexus Mods' Vortex mod manager, the original mod files you need to copy are stored in Vortex’s `downloads/appdata` folder, not your Stardew folder.
+If you download your mods through Nexus Mods's Vortex mod manager, the original mod files you need to copy are stored in Vortex’s `downloads/appdata` folder, not your Stardew folder.
 
 ## Controls & Navigation
 
