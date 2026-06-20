@@ -42,7 +42,7 @@
 /storage/emulated/0/StardewValley/
 ├── GameFiles/
 │   ├── Content/
-│   │   └── (all game assets)
+│   │   └── (所有的游戏assets)
 │   ├── BmFont.dll
 │   ├── Lidgren.Network.dll
 │   ├── Stardew Valley.dll
@@ -59,5 +59,5 @@
 │   └── (other SMAPI files)
 │
 └── Mods/
-    └── (your mods here)
+    └── (你的mod被放在这里)
 ```
