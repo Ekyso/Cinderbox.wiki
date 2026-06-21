@@ -6,7 +6,7 @@
 
 ### 我在哪里可以找到PC版本的游戏文件？
 
-从以下三种途径购买正版： [Steam](https://store.steampowered.com/app/413150/Stardew_Valley/), [GOG](https://www.gog.com/en/game/stardew_valley), 或者[HumbleBundle](https://www.humblebundle.com/store/stardew-valley). 
+从以下三种途径购买正版： [Steam](https://store.steampowered.com/app/413150/Stardew_Valley/)，[GOG](https://www.gog.com/en/game/stardew_valley)，或者[HumbleBundle](https://www.humblebundle.com/store/stardew-valley)。
 
 ### 在哪里可以找到Cinderbox能够使用的SMAPI？
 
