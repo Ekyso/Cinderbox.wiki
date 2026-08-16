@@ -31,6 +31,8 @@ There are multiple components that are in the process of being decoupled so I ca
 
 The device must be 64-bit, running Android 12 or higher.
 
+As of v0.8.0, initial support has been added for Android 8 through Android 12. This has been tested on a simulator, and needs to be tested by people with these devices.
+
 ### What version of SMAPI does Cinderbox run? 
 
 Currently, we are on a custom fork of the latest 4.5.2 build by Pathoschild.
