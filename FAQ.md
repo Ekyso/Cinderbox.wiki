@@ -124,15 +124,15 @@ Yes. The optional add-on **CinderTap** is part of the Cinderbox Pack, which you 
 Make sure you have **Cinderbox DayTimeMoneyBox** from the Cinderbox Pack installed. If it's set to vanilla, tap on the DayTimeMoneyBox in the top right. You can also change the appearance to mobile or hybrid and have a separate button for options.
 
 ### How can I split a stack of items in my inventory?
-- **Touch**
+- **Touch**:
    Hold the item to get however many you need.
-- **Virtual Joypad**
+- **Virtual Joypad**:
    Go to the in-game options and set the virtual joypad to show above menus. Move the cursor onto the item or tap the item twice. Tap the left button (A).
 
 ### How can I add bait/tackle to my fishing rod and ammo to my slingshot?
-- **Touch**
+- **Touch**:
    Hold the bait/ammo to select as many as you want. If it's tackle, you can just tap on it to select. Hold the rod/slingshot to place the item. You can also hold the rod/slingshot to take the items back.
-- **Virtual Joypad**
+- **Virtual Joypad**:
    Go to the in-game options and set the virtual joypad to show above menus.  Move the cursor onto the bait/ammo by tapping on it twice. Tap the right button (B) and navigate to the fishing rod or slingshot. Tap the left button (A).
 
 ### Can I use commands?
