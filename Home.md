@@ -2,7 +2,7 @@ Welcome to the Cinderbox wiki!
 
 ## Installation Guide
 
-1. Install the Cinderbox apk from Nexus mods or from here.
+1. Install the Cinderbox apk from [Nexus](https://www.nexusmods.com/stardewvalley/mods/43278), from [here](https://github.com/Ekyso/Cinderbox/releases), or from [Discord](https://discord.com/invite/cinderbox-1464708507923124264).
 2. Allow permissions when prompted.
 3. Follow the setup instructions.
 
