@@ -1,3 +1,5 @@
+*This is updated for version 0.8.0.*
+
 ## Downloads
 
 ### Where can I find the Cinderbox apk?
@@ -14,9 +16,9 @@ The latest version can be found [here](https://github.com/Ekyso/SMAPI-for-Cinder
 
 ### Can I play without having any access to a PC?
 
-You can use an emulator like Winlator to obtain the files.
+If you purchased the game from Steam, you can login to Steam during the setup process. Use your Steam app to authenticate your account. This allows you to download your game files directly.
 
-If you have the game purchased on your Steam account, you can try the Cinderbox Companion app by ObfuscatedVoid. You will need to log in with your Steam account.
+You can also use an emulator like Winlator to obtain the files.
 
 ### Where's the source code?
 
@@ -89,13 +91,15 @@ Here are a few common examples:
    - There are some inconsistencies with the map mods mentioned after. You may see some odd or mismatched tiles, but this will not break your save.
 
 ### Why is my game lagging?
-On the Cinderbox home screen, tap the cog on the top right and turn on `Event Profiling`. You can play for a day, then close the game and tap `Last Session` on the home screen to upload your log. Check for mods that take longer to work or appear more often than others. Consider removing mods that cause issues.
+
+On the Cinderbox Home screen, tap the cog on the top right. Under Desktop Performance, turn on `Event Profiling`. You can play for a day, then close the game and tap `Last Session` on the home screen to upload your log. Check for mods that take longer to work or appear more often than others. Consider removing mods that cause issues.
 
 Make sure to turn Event Profiling off when you're not using it as it is an extra thing for your device to process.
 
-In the `StardewValley/cinderbox-internal` folder, there is a file named `config.ini` with some options that may help with optimization. Event Profiling can also be turned on here if you are on a version where it is not included in the app settings.
+The first three options under Desktop Performance can help when enabled. 
 
 ### Why does my game have no background sound?
+
 Make sure your Stardew Valley game is updated to the latest version, copy the entire Content folder and replace your Content files with it. Make sure all the files are the same as what you have on PC.
 
 ### Why are my files from Vortex not working?
@@ -107,28 +111,35 @@ If you download your mods through Nexus Mods's Vortex mod manager, the original 
 
 ### What inputs does Cinderbox support?
 
-- Touch controls including a custom Virtual Joypad similar to the Virtual Joypad found on the mobile version of Stardew Valley. 
+- Touch controls including a custom Virtual Joypad similar to the Virtual Joypad found on the mobile version of Stardew Valley.
 - Physical gamepads work like the desktop version of Stardew Valley.
 - Physical mouse and keyboard work like the desktop version of Stardew Valley. If you use a physical keyboard and mouse, disconnecting/connecting mid-game will cause the app to crash. This will be fixed in a later version.
 
 ### Is TapToMove available?
 
-No. However, an add-on mod with similar capabilities is being worked on.
+Yes. The optional add-on **CinderTap** is part of the Cinderbox Pack, which you are prompted to install during setup. It includes autocombat for melee weapons and slingshot, allows you to drag on tiles to water/till or place/take items in machines, and can cast fishing rods diagonally.
 
 ### How do I open the game menu with just touch controls?
 
-Tap on the DayTimeMoneyBox in the top right.
+Make sure you have **Cinderbox DayTimeMoneyBox** from the Cinderbox Pack installed. If it's set to vanilla, tap on the DayTimeMoneyBox in the top right. You can also change the appearance to mobile or hybrid and have a separate button for options.
 
 ### How can I split a stack of items in my inventory?
-Go to the in-game options and set the virtual joypad to show above menus. Move the cursor onto the item or tap the item twice. Tap the left button (A).
+- **Touch**
+   Hold the item to get however many you need.
+- **Virtual Joypad**
+   Go to the in-game options and set the virtual joypad to show above menus. Move the cursor onto the item or tap the item twice. Tap the left button (A).
 
-### How can I add bait to my fishing rod and ammo to my slingshot?
-Go to the in-game options and set the virtual joypad to show above menus.  Move the cursor onto the bait/ammo by tapping on it twice. Tap the right button (B) and navigate to the fishing rod or slingshot. Tap the left button (A).
+### How can I add bait/tackle to my fishing rod and ammo to my slingshot?
+- **Touch**
+   Hold the bait/ammo to select as many as you want. If it's tackle, you can just tap on it to select. Hold the rod/slingshot to place the item. You can also hold the rod/slingshot to take the items back.
+- **Virtual Joypad**
+   Go to the in-game options and set the virtual joypad to show above menus.  Move the cursor onto the bait/ammo by tapping on it twice. Tap the right button (B) and navigate to the fishing rod or slingshot. Tap the left button (A).
 
 ### Can I use commands?
-You will need the special Cinderbox version of [So Many Toolbars](https://discord.com/channels/1464708507923124264/1506740407466201189) found on the Discord server. The Nexus version will not work. [Console Commands](https://discord.com/channels/1464708507923124264/1482758017953829035) is also downloadable on the Discord server.
 
-Create a QuickAction toolbar. Then, return to the global toolbar settings and scroll down to the bottom of the options for the newly created toolbar. Select `Manage saved commands`. From there, add the individual commands you want to use. You can then use these as QuickAction keys, similar to other keybinds.
+You will need the special Cinderbox version of **So Many Toolbars**, which is part of the Cinderbox Pack as of v0.8.0. You also need Console Commands, which is a mod included with SMAPI by default.
+
+Create a QuickAction toolbar. Then, return to the global toolbar settings and scroll down to the options for the newly created toolbar. Select `Manage saved commands`. From there, add the individual commands you want to use. You can then use these as QuickAction keys, similar to other keybinds.
 
 
 ## Support
