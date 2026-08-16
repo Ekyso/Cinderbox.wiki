@@ -15,3 +15,55 @@ Make sure the SMAPI version and Cinderbox Pack are the corresponding ones for yo
 - If your Cinderbox is the beta or alpha version from Discord, download and install the SMAPI and Cinderbox Pack zip files that come along with it.
 
 The setup flow has an option for Mobile, which requires files from the Play Store game. This is experimental and does not fully work. Expect bugs.
+
+## Folder Structure
+```
+/storage/emulated/0/StardewValley/
+│ 
+├── cinderbox-internal/
+│ 
+├── smapi-internal/
+│   └── (all SMAPI files)
+│
+├── desktop/
+│   │
+│   ├── ErrorLogs/
+│   │
+│   ├── GameFiles/
+│   │   ├── Content/
+│   │   │   └── (all game assets)
+│   │   ├── BmFont.dll
+│   │   ├── Lidgren.Network.dll
+│   │   ├── Stardew Valley.dll
+│   │   ├── StardewValley.GameData.dll
+│   │   └── xTile.dll
+│   │
+│   ├── Mods/
+│   │   └── (your desktop mods)
+│   │
+│   ├── SaveBackups/
+│   │
+│   ├── Saves/
+│   │
+│   ├── Screenshots/
+│   │
+│   └── config.ini
+│
+└── mobile/
+    │
+    ├── ErrorLogs/
+    │
+    ├── GameFiles/
+    │   └── (your files from the mobile game)
+    │
+    ├── Mods/
+    │   └── (your mobile mods)
+    │
+    ├── SaveBackups/
+    │
+    ├── Saves/
+    │
+    ├── Screenshots/
+    │
+    └── config.ini
+```
