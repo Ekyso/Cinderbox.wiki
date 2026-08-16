@@ -59,7 +59,7 @@ Your error is likely due to issues with the files. Make sure you have:
 
 Most mods are uploaded as zip files, which can be added via the Mods tab in the app.
 
-For other file types, extract the mod file into the `StardewValley/Mods` folder. Just like you would on the desktop version.
+For other file types, extract the mod file into the `StardewValley/desktop/Mods` folder. Just like you would on the desktop version.
 
 ### My game crashed! How can I view the logs?
 
@@ -67,7 +67,7 @@ Tap `Last Session` on the home screen and upload your log to the SMAPI website. 
 
 The log can also be manually uploaded:
 1. Go to https://smapi.io/log
-2. Find the `StardewValley/ErrorLogs` folder and upload the file named `SMAPI-crash.txt` or `SMAPI-latest.txt`.
+2. Find the `StardewValley/desktop/ErrorLogs` folder and upload the file named `SMAPI-crash.txt` or `SMAPI-latest.txt`.
 
 ### Should I worry about the warnings I am getting?
 
