@@ -16,7 +16,7 @@
 
 ### 如果我不能接触到电脑，我可以玩Cinxerbox吗？
 
-如果你在Steam上购买了游戏，你可以在配置这步登录Steam。用你的Steam app验证你的账号，以直接下载游戏文件(Gamefiles)。
+如果你在Steam上购买了游戏，你可以在配置这步登录Steam。用你的Steam app验证你的账号，以直接下载游戏文件（GameFiles）。
 
 你也可以使用模拟器如Winlator来获得文件。
 
