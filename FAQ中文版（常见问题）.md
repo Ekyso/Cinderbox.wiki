@@ -65,7 +65,7 @@ PC版本的SMAPI**不会**在Cinderbox上运行。你**必须**下载我们的�
 
 日志也可以被手动上传：
 
-1. 来到这个链接 https://smapi.io/log
+1. 来到这个链接https://smapi.io/log
 2. 找到这个`StardewValley/desktop/ErrorLogs`文件夹，并且上传名为`SMAPI-crash.txt`或者`SMAPI-latest.txt`的文件。
 
 ### 我应该担心我得到的警告（warnings）吗？
@@ -96,12 +96,10 @@ PC版本的SMAPI**不会**在Cinderbox上运行。你**必须**下载我们的�
 
 当你不使用事件分析功能的时候，确保已经把它关上。因为对于你的设备运行来说，它会造成额外负担。
 
-在`StardewValley/cinderbox-internal`文件夹中，有一个叫`config.ini`的文件，文件里面有一些也许有助于优化的选项。如果你的Cinderbox版本没有app设置，你也可以在这里打开事件分析。
-
 启用桌面版性能（Desktop Performance）这一项下的前三个选项会有帮助。
 
 ### 为什么我的游戏没有背景音？
-确保你的星露谷游戏已经更新到最新版本，复制整个星露谷文件夹然后用它重新安装你的GameFiles。
+确保你的星露谷游戏已经更新到最新版本，复制整个星露谷文件夹然后用它重新安装你的游戏文件（GameFiles）。
 
 或者，你也可以清理app数据，你会被提示完成配置流程，在这里你可以直接登录Steam来获得文件。
 
