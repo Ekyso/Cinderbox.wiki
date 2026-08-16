@@ -102,7 +102,9 @@ The first three options under Desktop Performance can help when enabled.
 
 ### Why does my game have no background sound?
 
-Make sure your Stardew Valley game is updated to the latest version, copy the entire Content folder and replace your Content files with it. Make sure all the files are the same as what you have on PC.
+Make sure your Stardew Valley game is updated to the latest version, copy the entire Stardew Valley folder and reinstall your GameFiles with it.
+
+Alternatively, you can also clear app data. Upon opening the app, you will be prompted to go through the setup flow, which allows you to login to Steam directly to get your files.
 
 ### Why are my files from Vortex not working?
 
