@@ -2,6 +2,10 @@ Welcome to the Cinderbox wiki!
 
 ## Installation Guide
 
+1. Install the Cinderbox apk from Nexus mods or from here.
+2. Allow permissions when prompted.
+3. Follow the setup instructions.
+
 Just compress the Stardew Valley folder into a zip file, then follow the steps in the app to install it. The required files will be detected by Cinderbox.
 
 As of v0.8.0, you can also choose to login directly to Steam during setup and this enables the app to download the game files for you. You will need to authenticate your account on the Steam app.
